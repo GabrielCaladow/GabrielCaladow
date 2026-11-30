@@ -3,7 +3,7 @@
 <div align="center">
   <h2>Aspiring AI Engineer</h2>
   <p>
-   🚀 I am a <strong>Computer Science</strong> undergrad at <a href="https://www.cesar.school/">CESAR School</a>, in Recife, Brazil
+   🚀 <strong>Computer Science</strong> undergrad at <a href="https://www.cesar.school/">CESAR School</a>, in Recife, Brazil
   </p>
 </div>
 
@@ -13,7 +13,7 @@
 </div>
 
 <div align="center">
-  <a href="mailto:gabrielcastrocalado@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&to=gabrielcastrocalado@gmail.com&su=Contato%20pelo%20GitHub" target="_blank">
     <img alt="Gmail" title="Send me an e-mail" src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
   </a>
   <a href="https://www.linkedin.com/in/gabrielcalado-tech/">
